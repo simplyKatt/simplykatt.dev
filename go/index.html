@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Dynamic URLs system</title>
+    </head>
+    <body>
+        <h1>https://simplykatt.dev/go</h1>
+        <p>This unfortunately is not <a href="">the game, "Go"</p>a></p>
+            <script>
+                path = window.location.pathname;
+                intended_path = path.replace("/go/", "");
+                window.location.replace("https://go.simplykatt.dev/" + intended_path);
+            </script>
+    </body>
+</html>
